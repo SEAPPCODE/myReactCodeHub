@@ -8,3 +8,5 @@ StockTickerApp :
 5. Choose a date from the calendar and type/select a company listed in the DropDown menu to get the stock information.
 6. Click on download button to export table data to JSON file.
 7. Downloaded file can be located in the 'Downloads' folder.
+
+I have attached an image file here, please check.
