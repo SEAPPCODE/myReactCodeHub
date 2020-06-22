@@ -1,4 +1,4 @@
-1) I spent about 20 hours to complete this coding challenge.
+1) I spent about 15 hours to complete this coding challenge.
 
 2) I would have added 
      - Unit Testing using Jest
