@@ -34,7 +34,7 @@ export default class ExportFile extends Component {
   render() {
     return (
       <div>
-        <button type="submit" onClick={this.callAPI}>Download</button>
+        <button className="ml-3" type="submit" onClick={this.callAPI}>Download</button>
        {/* <p>{this.state.apiResponse}</p>*/}
       </div>
     )
